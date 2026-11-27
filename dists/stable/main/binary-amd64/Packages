@@ -153,6 +153,23 @@ Description: Open-source agent orchestrator for parallel coding agents.
 
 Package: shelbi
 Architecture: amd64
+Version: 0.15.0
+Priority: optional
+Section: devel
+Maintainer: John W. Long <john@johnwlong.com>
+Installed-Size: 30500
+Depends: git, openssh-client
+Filename: pool/main/s/shelbi/shelbi_0.15.0_amd64.deb
+Size: 13626356
+MD5sum: 160dfe33cef6f0f2cd1af032c0e53b19
+SHA1: ddaa5b08518e7ba4a2f3de2edae67d9b599b78fc
+SHA256: f617b738f319512e8840f0c647078943f93139d93f79a4bb4b8b3ee10c2b0652
+SHA512: 6cd1b870bf2a312def57d7e43c6e7ad193363e2ec901b74d16f2d3147a6a0493343fab8b13e77512ab6270a63c88a3ba06688e5fab4edbc2d76be85dd55961d2
+Homepage: https://github.com/jlong/shelbi
+Description: Open-source agent orchestrator for parallel coding agents.
+
+Package: shelbi
+Architecture: amd64
 Version: 0.2.0
 Priority: optional
 Section: devel

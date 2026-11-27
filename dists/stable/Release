@@ -1,24 +1,24 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Tue, 10 Nov 2026 12:48:48 +0000
+Date: Fri, 27 Nov 2026 19:45:38 +0000
 Description: Shelbi APT repository
 Label: Shelbi
 Origin: Shelbi
 Suite: stable
 MD5Sum:
- c2926b21008dff4405922afcfff05f32              171 Release
- 07a95afdf23af564a16638d0254082fd            13244 main/binary-amd64/Packages
- 4fb2e5f38d1f094e432b50cf6236fec3             4067 main/binary-amd64/Packages.gz
+ 07438cc2f690976e16ebd51f321e6487              171 Release
+ 2659bc5acbb863dd2d4636803c7d7f4e            13908 main/binary-amd64/Packages
+ c4b148b91412b214339a5b1ed9213fb1             4254 main/binary-amd64/Packages.gz
 SHA1:
- 544340d888ddf0450774b213201448477ca15f00              171 Release
- 9744db6a2cd3169824c8a4e05ce7de3d938fe014            13244 main/binary-amd64/Packages
- 5cbe8e174bf343f129df42fc8f4a89618719b2b6             4067 main/binary-amd64/Packages.gz
+ 613adb89a1c14b60f2ffcfdb5965c39ed6932c47              171 Release
+ 6c675cddfe325f5b2206d2add08f57e3eab8b654            13908 main/binary-amd64/Packages
+ e3d86a330e14e2ccd1dcda70ab468db00319d783             4254 main/binary-amd64/Packages.gz
 SHA256:
- 13938d821ca1fa488e88460d8d32a04c47a3a3577cdc6148548a04f6df5e8b7f              171 Release
- e7f4084c860c4cd5ac1c0e43b0e63c2bb87e40268cb5e4277bc7befc53317886            13244 main/binary-amd64/Packages
- 0de24ffd55c515c20bfc737efeea3887acb2f7ea21d961e9c5b417c2f19d6dce             4067 main/binary-amd64/Packages.gz
+ f8816c7b113388584b4b1380872ce7ee97be5fbcdd0f7d2b70499860e4d21526              171 Release
+ 98a74f8b2935f358fdb26978a16b3c38465a3545cb7cb3c459105d5c465dcc47            13908 main/binary-amd64/Packages
+ de35e41334794e3957098efd03b84483c868ff3cb8d22b3ee21f48f97835f632             4254 main/binary-amd64/Packages.gz
 SHA512:
- 4e068753d04d88b0b9ca8ce8bff0a5855650e6d6bc53d22b8b9e8ffc60568bf1dc1571eaaa444c4b92605a100e6f39ccffec33c536b8de523f5a66e84224540f              171 Release
- e0ae9309569f10b655321e474cefb2d0089d7ad5ff6a5e31044f3e0f52be8db9f4539d8a35e03fccdbaa3789c9e5ae0a74bb942538daf75f120c8c437b7b09dd            13244 main/binary-amd64/Packages
- 54a696ac3133f90b61a748e1db6d4b6b6f099bd1ae4d9b523bf7ff8f97e7af05bb2365ecf9f9b8cbdf80d24b69110db06c62e1f78423bd7ec37099825cfdebca             4067 main/binary-amd64/Packages.gz
+ 26ffea94ec2eaf98e3f3bc2d97ee87ef295d51079c74e6032bedee19ce46b8798839b2afeffed1ac4cb35ae0599a3eb1ff6fd4f498971882952d56ab09c3d1d0              171 Release
+ 7c1d0be0142c11082300a55708f03e774f41d90e637c4ba8d4ee1ae99e0fe7f16be4382cfb75b250f141aa7b13f1f95369f4eb52ca63d1306bd2eeb258164106            13908 main/binary-amd64/Packages
+ 8272a887a6bf9bd3a9f86868995ff33827d51a9beb9fca40c0e0d91818b7813e9df343f5f24c779657f00fb94696855c1a973a2179b1a3f24e0e57a8117d14cb             4254 main/binary-amd64/Packages.gz
