@@ -4,31 +4,31 @@ Hash: SHA512
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Mon, 07 Dec 2026 00:23:08 +0000
+Date: Thu, 10 Dec 2026 13:43:47 +0000
 Description: Shelbi APT repository
 Label: Shelbi
 Origin: Shelbi
 Suite: stable
 MD5Sum:
- 47ce66f745483d2545f93d88709393f1              171 Release
- 2f8996823f66ed964f35ad38be84e5a3            14572 main/binary-amd64/Packages
- 7fb4b227346ce1df1dd7426cee46a04e             4467 main/binary-amd64/Packages.gz
+ 553388ae7d6dc7dc805e436a2a4240b8              171 Release
+ 7703f680f05b41b50280bbc61bf0d0a2            15236 main/binary-amd64/Packages
+ 901aa4fd3be0aaeab9d9b6d6f0d3ef98             4650 main/binary-amd64/Packages.gz
 SHA1:
- ca9e48099c201cfe5fe5bc52bdf96c22d101a593              171 Release
- d8c9e3d50c52be1a519e6f732e3786e2701625e4            14572 main/binary-amd64/Packages
- d7efd9b49659abab6a32b7ca9e1bd78b48dec297             4467 main/binary-amd64/Packages.gz
+ 2b54a3724b2cfdffeb2f2f3fd820c5fe4751cebf              171 Release
+ 8e34a40128549a1a70ece79b6dacb968850e67fb            15236 main/binary-amd64/Packages
+ cff639e9503ace5b45f745708e1f1e088d1a130c             4650 main/binary-amd64/Packages.gz
 SHA256:
- eb494e9cc16c8b80b194163aedfd6d5b0cb928b2298d11833ab2c047f98d6be9              171 Release
- 6789386d7b6574f0eb89432248e98f173dc6bb6f3f293cb3fa57c98ef9dde5b5            14572 main/binary-amd64/Packages
- 3f061ba978acef6505e89ac144a436d6eea255a7c523c9406d827cbb502f9e82             4467 main/binary-amd64/Packages.gz
+ 1128783d7a43ad917dcb71bb3c943a01a130ec770519f04f748fa646a397b9df              171 Release
+ 8a62144cfbd1ca290dbfe012256aac11842dc28cbd16dff23cae3d2bf9d55ac8            15236 main/binary-amd64/Packages
+ 98cdaefd37d063c852054f77b3a3e0a76af989477010adc5fb7e53b38f59a0a8             4650 main/binary-amd64/Packages.gz
 SHA512:
- 06009d4eff2850afabc420106f5ee1a78ccf7158a020bb5bf1c85fc28adedea76e3df24d5a7f0c9a296b8f0d2817356aeadbd9df015e9560849e71d20f62c116              171 Release
- 5b9a4aee0b4fcbac62f936235ce7777c9a48e1e4273dba90cf105d9e223cc0017b9f9cd8ba31aad2d5afc72c90e7b37289275e47cf20d2efe76df1b2b4240634            14572 main/binary-amd64/Packages
- b5ec149ae19df8c2c6cc322d5658a7eb6c083e33f5f0712af6975ba4e6768b435a24fe9bf6d16aee546327dcab28f4e75ce375138b460a9752fe53736c503a36             4467 main/binary-amd64/Packages.gz
+ 040603152cb9c012f79121abdb840936bfa9294c0e9813feafce168fea2ff46ae728e6aec6b358bbd8bc3fec3dd04e4a0b431e203c020755f23e7762bfa85c4d              171 Release
+ 2b5c81a79d4095eebfa01f6777b337f606640ec5b260d5696958a7d566c1e0cb97dbdbcaa0401374e2f9b871d9953cd2bc3dec6484293e70f2e8e1f73d7be1cc            15236 main/binary-amd64/Packages
+ 501ce71372c999e38418d4dacc77dea089b87d34b03a22fed91c0144fe1711c968ef9b3ecf510f337adeec380b74d3f79f487918b0e1c8cb52f9236eda976cd5             4650 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQT+b9e8Mwl8bC6nX1PheyrLDOEFUAUCaxX8bAAKCRDheyrLDOEF
-UBDJAPwO+YfbPkIMn0LuEFMvroq9Q1rozJ2cDZ8wpC9tfubsZgEAuJVakRoBWhnX
-tbS+eHjRUB18Y8OhQnclTDDIKj61LQ4=
-=2MAz
+iHUEARYKAB0WIQT+b9e8Mwl8bC6nX1PheyrLDOEFUAUCaxqskwAKCRDheyrLDOEF
+ULRdAQDof2a1pasv/XKoHLsp6KvMvepOXy5kKVGhaBAM1zEkhwEAtdXimZUiKY3J
+XDynRmwK+f7rqZXLNAsasJObPj6QDgQ=
+=gfVV
 -----END PGP SIGNATURE-----
